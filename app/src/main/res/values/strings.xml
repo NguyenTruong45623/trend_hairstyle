@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Hairstyle</string>
+    <!--    onboarding-->
+    <string name="introduce_text">Transform your look instantly with our cutting-edge hairstyle change app, designed to capture every strand and texture with stunning photographic accuracy. Explore a wide variety of trendy cuts, vibrant hair colors, and personalized styles that highlight your individuality and personality. Each virtual transformation is rendered in high resolution, showcasing realistic lighting, natural movement, and intricate details, allowing you to experiment fearlessly and find the perfect style that celebrates your unique beauty and creativity.</string>
+    <string name="get_start">Get Started</string>
+
+    <!--    Bottom Navigation-->
+    <string name="ai_generate">Hairstyle</string>
+    <string name="generate">Generate</string>
+    <string name="history">Gallery</string>
+    <string name="setting">Setting</string>
+z
+    <!--    AI Generate screen-->
+    <string name="prompt_option">Select color: </string>
+    <string name="nation_option">Select hair attributes: </string>
+    <string name="photo_options">Select a photo of the person whose hairstyle you want to change.</string>
+    <string name="clothes">Hair Style: </string>
+    <string name="nation">Category: </string>
+    <string name="lib_photo">Gallery</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="generate_images">Generate Images</string>
+
+    <!--    Result screen-->
+    <string name="result_title">Result</string>
+    <string name="share">Share</string>
+
+    <!--    History detail screen-->
+    <string name="history_detail">History Detail</string>
+    <string name="delete">Delete</string>
+    <string name="ok">Ok</string>
+    <string name="cancel">Cancel</string>
+    <string name="message_dialog_delete">Are you sure you want to delete?</string>
+
+    <!--    Setting screen-->
+    <string name="language">Language</string>
+    <string name="color_interface">Interface Color</string>bm
+    <string name="text_gererate_result">generating result ...</string>
+    <string name="generate_images_failure">Generate image failure. Please try again with other image</string>
+    <string name="no_internet">No internet</string>
+    <string name="loading">Loading...</string>
+    <string name="load_image_failure">Loading image failure!.</string>
+    <string name="choose_your_image">Please choose your image want to wear traditional clothes</string>
+    <string name="share_app">Share the app</string>
+    <string name="rate_app">Rate the app</string>
+    <string name="watch_ad_to_get_more">Watch ads for more images</string>
+    <string name="explore_more_apps">More apps from 3T-Tech</string>
+    <string name="search_text" translatable="false">Search</string>
+    <string name="select_country">Select hair style: </string>
+    <string name="invalid_number">Invalid Phone Number</string>
+    <string name="choose_your_traditional_clothes">Please choose skin</string>
+    <string name="text_total_count_by_zero">You’ve run out of turns. Watch ads to earn 3 turns</string>
+    <string name="dialog_watch_ads">Watch ADS</string>
+    <string name="theme">Select theme you want to cover</string>
+    <string name="share_application_message"><![CDATA[The application helps users wear legendary clothes. --> https://play.google.com/store/apps/details?id=]]></string>
+</resources>
